@@ -1,3 +1,3 @@
 ### Bắt đầu
 
-- [Hướng dẫn nhanh](https://github.com/RoxaVN/roxavn/wiki/QuickStart-vi-VN)
+- [Tạo module](https://github.com/RoxaVN/roxavn/wiki/CreateModule-vi-VN)
