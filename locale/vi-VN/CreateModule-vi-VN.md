@@ -2,21 +2,21 @@
 
 1. Bắt đầu tạo 1 module cho RoxaVN
 
-```
-mkdir test-app
-cd test-app
+```bash
+mkdir test-module
+cd test-module
 npx @roxavn/cli gen module
 ```
 
 2. Lúc này script đã tạo sẵn code base và cài đặt các thư viện cần thiết. Bạn muốn chuẩn hóa code base với prettier, commitlint, ... thì chạy thêm câu lệnh sau
 
-```
+```bash
 npx roxavn gen module convention
 ```
 
 3. Tiếp theo, bạn tạo file .env với nội dung sau để cấu hình môi trường
 
-```
+```bash
 # thông tin kết nối đến postgresql
 DATABASE_URL = 'postgresql://admin:admin@localhost:5434/roxavn'
 # log các câu truy vấn sql
@@ -25,13 +25,13 @@ DATABASE_LOGGING = 1
 
 4. Tạo các bảng cho database
 
-```
+```bash
 npx roxavn migration run
 ```
 
 5. Tạo user admin và cập nhật các quyền cần thiết
 
-```
+```bash
 # khởi chạy REPL để tương tác với module
 npx roxavn repl
 
@@ -41,7 +41,7 @@ npx roxavn repl
 
 6. Chạy server ở môi trường dev
 
-```
+```bash
 npm run dev
 ```
 
@@ -49,7 +49,7 @@ npm run dev
 
 8. Bạn có thể thêm các module có sẵn từ RoxaVN hay từ các nhà phát triển khác
 
-```
+```bash
 npm i @roxavn/module-project
 
 # đồng bộ module mới với môi trường dev hiện tại
