@@ -1,7 +1,6 @@
 # Cấu trúc module
 
-```
-test-module/
+<pre>
 ├── src/
 │   ├── base/             # chứa code dùng chung cho cả server/ và web/
 │   │   ├── module.ts     # khai báo module
@@ -17,7 +16,7 @@ test-module/
 │   │   └── services/     # chứa file service thực thi api hay job
 |   ├── web/              # chứa code cho phía web
 │   │   ├── module.ts     # khai báo module web
-│   │   ├── pages/        # chứa file khai báo web page, [chi tiết](https://remix.run/docs/en/1.19.3/file-conventions/routes-files)
+│   │   ├── pages/        # chứa file khai báo web page, <a href="https://remix.run/docs/en/1.19.3/file-conventions/routes-files">chi tiết</a>
 │   │       └── abc.tsx   # link page http://localhost:3000/abc
 │   │   ├── admin/        # chứa page cho admin app
 │   │   ├── me/           # chứa page cho me app
@@ -36,4 +35,4 @@ test-module/
 ├── dist/              # để publish module, được tạo ra sau khi chạy `npx roxavn build`
 ├── .web/              # cho quá trình dev, được tạo ra sau khi chạy `npx roxavn sync`
 └── package.json
-```
+</pre>
