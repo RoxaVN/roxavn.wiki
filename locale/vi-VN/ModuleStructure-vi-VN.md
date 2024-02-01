@@ -24,6 +24,7 @@ test-module/
 │   │   ├── admin/        # chứa page cho admin app
 │   │   ├── me/           # chứa page cho me app
 │   │   └── components/   # chứa file React components
+│   │
 |   └── hook/             # chứa file hook service, khi user dùng REPL `npx roxavn repl`
 |
 ├── static/            # chứa các file static
