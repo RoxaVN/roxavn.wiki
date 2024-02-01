@@ -31,7 +31,7 @@ test-module/
 │   ├── locales/       # chứa các file dịch cho các ngôn ngữ
 │   │   ├── en.json    # file dịch cho ngôn ngữ tiếng anh
 │   │   └── vi.json    # file dịch cho ngôn ngữ tiếng việt
-|   ├── icon.svg       # logo cho module
+|   ├── icon.svg       # icon cho module
 |   ├── abc.txt        # có thể thêm bất cứ file vào trong folder này
 |   └── test/
 |       └── a.png      # link file http://localhost:3000/static/test-module/test/a.png

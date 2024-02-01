@@ -37,7 +37,7 @@ const Page = () => {
 };
 ```
 
-3. Cập nhật file dịch cho ngôn ngữ tiếng anh `static/locales/en.json` cho các key mới
+3. Cập nhật file dịch ngôn ngữ tiếng anh `static/locales/en.json` cho các key mới. Xem thêm [react-i18next](https://react.i18next.com/)
 
 ```json
 {
@@ -49,3 +49,5 @@ const Page = () => {
   }
 }
 ```
+
+4. Cập nhật icon cho module để hiện thị trong admin dashboard bằng cách cập nhật file `static/icon.svg`
