@@ -5,4 +5,4 @@
 - [Tạo entity](https://github.com/RoxaVN/roxavn/wiki/CreateEntity-vi-VN)
 - [Tạo api](https://github.com/RoxaVN/roxavn/wiki/CreateApi-vi-VN)
 - [Admin dashboard](https://github.com/RoxaVN/roxavn/wiki/AdminDashboard-vi-VN)
-- [Install hook](https://github.com/RoxaVN/roxavn/wiki/InstallHook-vi-VN.md)
+- [Install hook](https://github.com/RoxaVN/roxavn/wiki/InstallHook-vi-VN)
