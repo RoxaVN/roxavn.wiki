@@ -57,4 +57,15 @@ npx roxavn gen api getMany
 ✔ What's your api source name (in camelCase)? · job
 ```
 
-6. Bạn có thể tự khám phá thêm chế độ tạo các loại api khác `delete`, `update`, `getOne`, `upsert`
+6. Cập nhật lại import để sửa lỗi `Cannot find name 'PaginationRequest'`
+
+```ts
+import {
+  ApiSource,
+  ExactProps,
+  MinLength,
+  PaginationRequest,
+} from "@roxavn/core/base";
+```
+
+Bạn có thể tự khám phá thêm chế độ tạo các loại api khác `delete`, `update`, `getOne`, `upsert`

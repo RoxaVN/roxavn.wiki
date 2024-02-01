@@ -4,3 +4,4 @@
 - [Cấu trúc module](https://github.com/RoxaVN/roxavn/wiki/ModuleStructure-vi-VN)
 - [Tạo entity](https://github.com/RoxaVN/roxavn/wiki/CreateEntity-vi-VN)
 - [Tạo api](https://github.com/RoxaVN/roxavn/wiki/CreateApi-vi-VN)
+- [Admin dashboard](https://github.com/RoxaVN/roxavn/wiki/AdminDashboard-vi-VN)
