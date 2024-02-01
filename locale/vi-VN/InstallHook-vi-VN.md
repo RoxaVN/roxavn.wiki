@@ -37,4 +37,4 @@ npx roxavn repl
 > await runInstallHooks()
 ```
 
-4. Vào lại trang `http://localhost:3000/admin/apps` sẽ thấy module mới
+4. Vào lại trang `http://localhost:3000/admin/apps` sẽ thấy module mới. Click vào module có thể thêm mới và xem các `job` được tạo
