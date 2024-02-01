@@ -1,5 +1,6 @@
 ### Bắt đầu
 
+- [Giới thiệu](https://github.com/RoxaVN/roxavn/wiki/Home-vi-VN)
 - [Tạo module](https://github.com/RoxaVN/roxavn/wiki/CreateModule-vi-VN)
 - [Cấu trúc module](https://github.com/RoxaVN/roxavn/wiki/ModuleStructure-vi-VN)
 - [Tạo entity](https://github.com/RoxaVN/roxavn/wiki/CreateEntity-vi-VN)
