@@ -1,6 +1,7 @@
 # Cấu trúc module
 
 <pre>
+test-module/
 ├── src/
 │   ├── base/             # chứa code dùng chung cho cả server/ và web/
 │   │   ├── module.ts     # khai báo module
@@ -9,15 +10,17 @@
 │   │   └── apis          # chứa file khai báo api
 │   │       ├── task.ts   # khai báo api cho đối tượng `task`
 │   │       └── group.ts  # khai báo api cho đối tượng `group`
+│   │
 |   ├── server/           # chứa code cho phía backend
 │   │   ├── module.ts     # khai báo module backend
 │   │   ├── entities/     # chứa file khai báo entity cho database
 │   │   ├── migrations/   # chứa file chạy migrations cho database
 │   │   └── services/     # chứa file service thực thi api hay job
+│   │
 |   ├── web/              # chứa code cho phía web
 │   │   ├── module.ts     # khai báo module web
 │   │   ├── pages/        # chứa file khai báo web page, <a href="https://remix.run/docs/en/1.19.3/file-conventions/routes-files">chi tiết</a>
-│   │       └── abc.tsx   # link page http://localhost:3000/abc
+│   │   │   └── abc.tsx   # link page http://localhost:3000/abc
 │   │   ├── admin/        # chứa page cho admin app
 │   │   ├── me/           # chứa page cho me app
 │   │   └── components/   # chứa file React components
