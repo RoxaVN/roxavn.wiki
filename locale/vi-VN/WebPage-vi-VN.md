@@ -40,4 +40,4 @@ export function loader(args: LoaderFunctionArgs) {
 }
 ```
 
-2. Bạn có thể thêm bất kỳ web page nào trong thư mục `src/web/pages`. Cách đặt tên web page có thể tham khảo thêm từ [Remix](https://remix.run/docs/en/1.19.3/file-conventions/routes-files)
+2. RoxaVN được xây dựng trên [Remix](https://remix.run/). Với Remix tạo 1 web page ở trong thư mục `app/routes`, còn với RoxaVN thêm ở trong thư mục `src/web/pages`. RoxaVN sử dụng chuẩn đặt tên web page từ Remix version 1, nên tìm hiểu thêm về web page tham khảo [tại đây](https://remix.run/docs/en/1.19.3/file-conventions/routes-files)
