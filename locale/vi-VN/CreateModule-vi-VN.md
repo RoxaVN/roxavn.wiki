@@ -79,4 +79,4 @@ npx roxavn repl
 > await runInstallHooks()
 ```
 
-12. Refresh lại trang `http://localhost:3000/admin/apps` thì sẽ thấy module mới `@roxavn/module-project`
+12. Refresh lại trang `http://localhost:3000/admin/apps` thì sẽ thấy module mới `@roxavn/module-project`. Có thể xem các permissions mới tại `http://localhost:3000/admin/apps/@roxavn@module-user/roles`
