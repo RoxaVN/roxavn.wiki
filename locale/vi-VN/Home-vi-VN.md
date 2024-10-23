@@ -31,4 +31,4 @@ RoxaVN sử dụng Restful API, [Socket-IO](https://socket.io/) để backend v�
 
 ##### Utils
 
-- [Lodash](https://lodash.com/) thư viện hỗ trợ các hàm hữu ích
+- [ES-toolkit](https://es-toolkit.slash.page/) thư viện hỗ trợ các hàm hữu ích
