@@ -18,7 +18,7 @@ npx roxavn gen module convention
 
 ```bash
 # thông tin kết nối đến postgresql
-DATABASE_URL = 'postgresql://admin:admin@localhost:5434/roxavn'
+DATABASE_URL = 'postgresql://admin:admin@localhost:5432/roxavn'
 # log các câu truy vấn sql
 DATABASE_LOGGING = 1
 ```
