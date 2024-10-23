@@ -19,7 +19,8 @@ RoxaVN sử dụng Restful API, [Socket-IO](https://socket.io/) để backend v�
 - [Remix](https://remix.run/) để tạo các trang web hỗ trợ SEO với [React](https://react.dev/)
 - [Vite](https://vitejs.dev/) hỗ trợ cho việc phát triển và build khi triển khai production
 - [PostgreSQL](https://www.postgresql.org/) lưu trữ data
-- [Typeorm](https://typeorm.io/) thư viện orm hỗ trợ định nghĩa các entity và truy vấn dữ liệu từ database
+- [Kysely](https://kysely.dev/) tạo các truy vấn với database (type-safe SQL cho typescript)
+- [Typeorm](https://typeorm.io/) thư viện orm hỗ trợ định nghĩa các entity và quản lý các migration
 
 ##### Frontend
 
