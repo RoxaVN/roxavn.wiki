@@ -91,4 +91,30 @@ getMany: jobSource.getMany({
   }),
 ```
 
+7. Cập nhật file `src/server/services/job.ts` như sau 
+
+```
+import { InferApiRequest } from '@roxavn/core/base';
+import { CreateEntityService, GetManyEntitiesService } from '@roxavn/core/server';
+
+import { jobApi } from '../../base/index.js';
+import { Job } from '../entities/index.js';
+import { serverModule } from '../module.js';
+
+@serverModule.useApi(jobApi.create)
+export class CreateJobService extends CreateEntityService<
+  InferApiRequest<typeof jobApi.create>
+> {
+  entity = Job;
+}
+
+@serverModule.useApi(jobApi.getMany)
+export class GetJobsService extends GetManyEntitiesService<
+  InferApiRequest<typeof jobApi.getMany>,
+  Job
+> {
+  entity = Job;
+}
+```
+
 Bạn có thể tự khám phá thêm chế độ tạo các loại api khác `delete`, `update`, `getOne`, `upsert`
