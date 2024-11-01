@@ -27,17 +27,29 @@ Script sẽ tự tạo thêm permission `CreateJob` và gán vào api create. Ng
 4. Cập nhật schema cho Job ở `src/base/access.ts` tương ứng với Job entity như sau
 
 ```ts
-Job: new Scope({
-  name: 'job',
-  schema: Type.Object({
-    id: Type.String(),
-    name: Type.String(),
-    description: Type.String(),
-    metadata: Type.Metadata(),
-    createdDate: Type.Date(),
-    updatedDate: Type.Date(),
+import { accessManager, Scope, Type } from "@roxavn/core/base";
+
+import { baseModule } from "./module.js";
+
+export const scopes = accessManager.makeScopes(baseModule, {
+  Job: new Scope({
+    name: "job",
+    schema: Type.Object({
+      id: Type.String(),
+      name: Type.String(),
+      description: Type.String(),
+      metadata: Type.Metadata(),
+      createdDate: Type.Date(),
+      updatedDate: Type.Date(),
+    }),
   }),
-})
+});
+
+export const permissions = accessManager.makePermissions(scopes, {
+  CreateJob: {},
+});
+
+export const roles = accessManager.makeRoles(scopes, permissions, {});
 ```
 
 Đồng thời cập nhật `request` cho api `create` để user có thể tạo mới với thuộc tính `name`, `description` của `job`
