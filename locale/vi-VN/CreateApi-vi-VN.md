@@ -22,31 +22,41 @@ npx roxavn gen api create
 ✔ What's your api source name (in camelCase)? · job
 ```
 
-Script sẽ tự tạo thêm permission `CreateJob` và gán vào api create. Ngoài ra script cũng tự tạo thêm `CreateJobApiService` ở `src/server/services/job.ts`
+Script sẽ tự tạo thêm permission `CreateJob` và gán vào api create. Ngoài ra script cũng tự tạo thêm `CreateJobService` ở `src/server/services/job.ts`
 
-4. Cập nhật `JobResponse` interface ở `src/base/apis/job.ts` tương ứng với Job entity như sau
+4. Cập nhật schema cho Job ở `src/base/access.ts` tương ứng với Job entity như sau
 
 ```ts
-export interface JobResponse {
-  id: string;
-  name: string;
-  description: string;
-  metadata?: Record<string, any>;
-  createdDate: Date;
-  updatedDate: Date;
-}
+Job: new Scope({
+  name: 'job',
+  schema: Type.Object({
+    id: Type.String(),
+    name: Type.String(),
+    description: Type.String(),
+    metadata: Type.Metadata(),
+    createdDate: Type.Date(),
+    updatedDate: Type.Date(),
+  }),
+})
 ```
 
-Đồng thời cập nhật `CreateJobRequest` để cho phép user có thể tạo mới với thuộc tính `name`, `description` của `job`
+Đồng thời cập nhật `request` cho api `create` để user có thể tạo mới với thuộc tính `name`, `description` của `job`
 
 ```ts
-export class CreateJobRequest extends ExactProps<CreateJobRequest> {
-  @MinLength(1)
-  public readonly name: string;
-
-  @MinLength(1)
-  public readonly description: string;
-}
+create: jobSource.create({
+    request: Type.Object({
+      name: Type.String({ minLength: 1 }),
+      description: Type.String(),
+    }),
+    authorization: {
+      policies: [
+        accessManager.policies.Module(
+          baseModule,
+          permissions.CreateJob
+        ),
+      ],
+    },
+  }),
 ```
 
 5. Tạo api getMany cho đối tượng `job` (dùng api này để lấy các đối tượng `job` trong database theo từng trang)
@@ -55,17 +65,6 @@ export class CreateJobRequest extends ExactProps<CreateJobRequest> {
 npx roxavn gen api getMany
 
 ✔ What's your api source name (in camelCase)? · job
-```
-
-6. Cập nhật lại import để sửa lỗi `Cannot find name 'PaginationRequest'`
-
-```ts
-import {
-  ApiSource,
-  ExactProps,
-  MinLength,
-  PaginationRequest,
-} from "@roxavn/core/base";
 ```
 
 Bạn có thể tự khám phá thêm chế độ tạo các loại api khác `delete`, `update`, `getOne`, `upsert`
