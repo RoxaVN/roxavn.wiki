@@ -93,7 +93,7 @@ getMany: jobSource.getMany({
 
 7. Cập nhật file `src/server/services/job.ts` như sau 
 
-```
+```ts
 import { InferApiRequest } from '@roxavn/core/base';
 import { CreateEntityService, GetManyEntitiesService } from '@roxavn/core/server';
 
