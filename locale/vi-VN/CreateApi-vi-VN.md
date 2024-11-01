@@ -50,10 +50,7 @@ create: jobSource.create({
     }),
     authorization: {
       policies: [
-        accessManager.policies.Module(
-          baseModule,
-          permissions.CreateJob
-        ),
+        accessManager.policies.Module(baseModule, permissions.CreateJob),
       ],
     },
   }),
@@ -65,6 +62,21 @@ create: jobSource.create({
 npx roxavn gen api getMany
 
 ✔ What's your api source name (in camelCase)? · job
+```
+
+6. Cập nhật request của `getMany` api để tìm kiếm với `name` của `job`
+
+```ts
+getMany: jobSource.getMany({
+    request: Type.PaginationRequest({
+      name: Type.Optional(Type.String()),
+    }),
+    authorization: {
+      policies: [
+        accessManager.policies.Module(baseModule, permissions.ReadJobs),
+      ],
+    },
+  }),
 ```
 
 Bạn có thể tự khám phá thêm chế độ tạo các loại api khác `delete`, `update`, `getOne`, `upsert`
