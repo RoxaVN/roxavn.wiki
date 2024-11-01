@@ -14,24 +14,15 @@ Thay đổi entity ở file `src/server/entities/job.entity.ts` như sau
 
 ```ts
 @Entity()
-export class Job {
-  @PrimaryGeneratedColumn("uuid")
-  id: string;
+export class Job extends BaseEntity {
+  @PrimaryGeneratedColumn('uuid')
+  id: Generated<string>;
 
   @Column("text")
   name: string;
 
   @Column("text")
   description: string;
-
-  @Column({ type: "jsonb", nullable: true })
-  metadata?: Record<string, any>;
-
-  @CreateDateColumn({ type: "timestamptz" })
-  createdDate: Date;
-
-  @UpdateDateColumn({ type: "timestamptz" })
-  updatedDate: Date;
 }
 ```
 
