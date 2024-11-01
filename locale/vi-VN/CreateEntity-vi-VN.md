@@ -7,7 +7,7 @@ RoxaVN dùng thư viện [Typeorm](https://typeorm.io/) để map các bảng tr
 ```bash
 npx roxavn gen entity
 
-✔ What's your entity name (in camelCase)? · job
+✔ What's your entity name? · job
 ```
 
 Thay đổi entity ở file `src/server/entities/job.entity.ts` như sau
