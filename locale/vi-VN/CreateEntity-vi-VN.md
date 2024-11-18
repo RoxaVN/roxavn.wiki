@@ -1,6 +1,6 @@
 # Tạo entity
 
-RoxaVN dùng thư viện [Typeorm](https://typeorm.io/) để map các bảng trong database sang các entity để thuận tiện cho việc query dữ liệu (vui lòng đọc thêm tài liệu của [Typeorm](https://typeorm.io/))
+RoxaVN dùng thư viện [Typeorm](https://typeorm.io/) để map các bảng trong database sang các entity, và [Kysely](https://kysely.dev/) để thuận tiện cho việc query dữ liệu (vui lòng đọc thêm tài liệu của [Typeorm](https://typeorm.io/), và [Kysely](https://kysely.dev/))
 
 1. Tạo entity `job` với câu lệnh
 
