@@ -7,7 +7,7 @@ npm run build
 npm publish
 ```
 
-2. Bạn có thể chạy module này như 1 service độc lập trong môi trường production
+2. Hoặc bạn có thể chạy module này như 1 service độc lập trong môi trường production
 
 ```bash
 npx roxavn build -s
