@@ -15,20 +15,15 @@ npx roxavn gen web admin
 ```ts
 import { Textarea, TextInput } from "@mantine/core";
 import { formatDateTime, formatRelativeTime } from "@roxavn/core";
-import {
-  ApiCardTable,
-  ApiFilterModalButton,
-  CreateFormModalButton,
-  PageItem,
-} from "@roxavn/core/web";
+import { ResourceAction ResourceList } from "@roxavn/core/web";
 import { IconBriefcase } from "@tabler/icons-react";
-
 import { jobApi } from "../../base/index.js";
+import { webModule } from '../export/index.js';
 
-export const jobPage = PageItem.make({
+export const jobPage = webModule.addAdminPage({
   icon: IconBriefcase,
   element: (
-    <ApiCardTable
+    <ResourceList
       api={jobApi.getMany}
       columns={{
         name: {},
@@ -36,21 +31,19 @@ export const jobPage = PageItem.make({
         createdDate: { render: formatDateTime },
         updatedDate: { render: formatRelativeTime },
       }}
-      renderHeaderActions={({ apiFilter }) => [
-        <ApiFilterModalButton
-          initialValues={apiFilter(["name"])}
-          renderForm={({ field }) => [field(TextInput, { name: "name" })]}
-        />,
-        <CreateFormModalButton
-          formProps={{
-            api: jobApi.create,
-            renderForm: ({ field }) => [
-              field(TextInput, { name: "name" }),
-              field(Textarea, { name: "description" }),
-            ],
-          }}
-          size="xl"
-        />,
+      filters={{
+        renderForm: ({ field }) => [
+          field(TextInput, { name: "name" })
+        ],
+      }}
+      renderHeaderActions={() => [
+        ResourceAction.createForm({
+          api: userApi.create,
+          renderForm: ({ field }) => [
+            field(TextInput, { name: 'name' }),
+            field(Textarea, { name: 'description' }),
+          ],
+        })
       ]}
     />
   ),
@@ -70,4 +63,4 @@ export const jobPage = PageItem.make({
 }
 ```
 
-4. Cập nhật icon cho module để hiện thị trong admin dashboard bằng cách cập nhật file `static/icon.svg`
+4. Cập nhật icon cho module để hiện thị trong admin dashboard bằng cách cập nhật file `static/icon.png`

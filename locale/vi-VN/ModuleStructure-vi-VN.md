@@ -13,19 +13,19 @@ test-module/
 │   │
 |   ├── server/           # chứa code cho phía backend
 │   │   ├── module.ts     # khai báo module backend
-│   │   ├── entities/     # chứa file khai báo entity cho database
 │   │   ├── migrations/   # chứa file chạy migrations cho database
 │   │   └── services/     # chứa file service thực thi api hay job
 │   │
-|   ├── web/              # chứa code cho phía web
-│   │   ├── module.ts     # khai báo module web
-│   │   ├── pages/        # chứa file khai báo web page, <a href="https://remix.run/docs/en/1.19.3/file-conventions/routes-files">chi tiết</a>
-│   │   │   └── abc.tsx   # link page http://localhost:3000/abc
-│   │   ├── admin/        # chứa page cho admin app
-│   │   ├── me/           # chứa page cho me app
-│   │   └── components/   # chứa file React components
+|   ├── hook/             # chứa file hook service, khi user chạy `npx roxavn hook`
 │   │
-|   └── hook/             # chứa file hook service, khi user dùng REPL `npx roxavn repl`
+|   └── web/                  # chứa code cho phía web
+│       ├── admin/            # chứa page cho admin app
+│       ├── me/               # chứa page cho me app
+│       ├── pages/            # chứa file khai báo web page, <a href="https://remix.run/docs/en/1.19.3/file-conventions/routes-files">chi tiết</a>
+│       │   └── abc.tsx       # link page http://localhost:3000/abc
+│       └── export/           # chứa page cho me app
+│           ├── module.ts     # khai báo module web
+│           └── components/   # chứa file React components dùng chung
 |
 ├── static/            # chứa các file static
 │   ├── locales/       # chứa các file dịch cho các ngôn ngữ

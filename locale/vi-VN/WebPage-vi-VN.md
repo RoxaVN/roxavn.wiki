@@ -11,14 +11,13 @@
 
 ```ts
 import { accessManager, ApiSource, Type } from "@roxavn/core/base";
-
-import { baseModule } from "../module.js";
+import { baseModule } from "../export/index.js";
 import { scopes } from "../access.js";
 
 const routeSource = new ApiSource(accessManager.scopes.Route, baseModule);
 
 export const routeApi = {
-  jobs: routeSource.custom({
+  jobs: routeSource.api({
     method: "GET",
     path: routeSource.apiPath() + "/jobs",
     request: Type.Object({}),

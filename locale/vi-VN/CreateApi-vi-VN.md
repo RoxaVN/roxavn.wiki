@@ -27,22 +27,16 @@ Script sẽ tự tạo thêm permission `CreateJob` và gán vào api create. Ng
 4. Cập nhật schema cho Job ở `src/base/access.ts` tương ứng với Job entity như sau
 
 ```ts
-import { accessManager, Scope, Type } from "@roxavn/core/base";
-
+import { accessManager, Type } from "@roxavn/core/base";
 import { baseModule } from "./module.js";
 
 export const scopes = accessManager.makeScopes(baseModule, {
-  Job: new Scope({
-    name: "job",
-    schema: Type.Object({
-      id: Type.String(),
+  Job: {
+    schema: Type.Entity({
       name: Type.String(),
       description: Type.String(),
-      metadata: Type.Metadata(),
-      createdDate: Type.Date(),
-      updatedDate: Type.Date(),
     }),
-  }),
+  },
 });
 
 export const permissions = accessManager.makePermissions(scopes, {
@@ -62,7 +56,7 @@ create: jobSource.create({
     }),
     authorization: {
       policies: [
-        accessManager.policies.Module(baseModule, permissions.CreateJob),
+        policies.Module(baseModule, permissions.CreateJob),
       ],
     },
   }),
@@ -85,7 +79,7 @@ getMany: jobSource.getMany({
     }),
     authorization: {
       policies: [
-        accessManager.policies.Module(baseModule, permissions.ReadJobs),
+        policies.Module(baseModule, permissions.ReadJobs),
       ],
     },
   }),
@@ -96,25 +90,27 @@ getMany: jobSource.getMany({
 ```ts
 import { InferApiRequest } from '@roxavn/core/base';
 import { CreateEntityService, GetManyEntitiesService } from '@roxavn/core/server';
-
-import { jobApi } from '../../base/index.js';
-import { Job } from '../entities/index.js';
+import { jobApi, scopes } from '../../base/index.js';
 import { serverModule } from '../module.js';
 
 @serverModule.useApi(jobApi.create)
 export class CreateJobService extends CreateEntityService<
   InferApiRequest<typeof jobApi.create>
 > {
-  entity = Job;
+  scope = scopes.Job;
 }
 
 @serverModule.useApi(jobApi.getMany)
 export class GetJobsService extends GetManyEntitiesService<
   InferApiRequest<typeof jobApi.getMany>,
-  Job
+  typeof scopes.Job
 > {
-  entity = Job;
+  scope = scopes.Job;
 }
 ```
 
-Bạn có thể tự khám phá thêm chế độ tạo các loại api khác `delete`, `update`, `getOne`, `upsert`
+Bạn có thể tự khám phá thêm chế độ tạo các loại api khác `delete`, `update`, `getOne`, ...
+
+```
+npx roxavn gen api all
+```

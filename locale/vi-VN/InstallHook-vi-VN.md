@@ -31,12 +31,10 @@ export class InstallHook extends BaseInstallHook {
 }
 ```
 
-3. Chạy install hook qua REPL để cập nhật role mới
+3. Chạy install hook để cập nhật role mới
 
 ```bash
-npx roxavn repl
-
-> await runInstallHooks()
+npx roxavn hook
 ```
 
 4. Vào lại trang `http://localhost:3000/admin/apps` sẽ thấy module mới. Click vào module có thể thêm mới và xem các `job` được tạo
