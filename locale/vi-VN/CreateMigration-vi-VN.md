@@ -1,4 +1,4 @@
-# Tạo entity
+# Tạo migration
 
 1. Tự động tạo migration từ scope `job`
 
