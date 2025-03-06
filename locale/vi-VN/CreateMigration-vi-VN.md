@@ -1,6 +1,6 @@
 # Tạo entity
 
-1. Tự động tạo migration cho từ scope `job`
+1. Tự động tạo migration từ scope `job`
 
 ```bash
 npx roxavn migration
