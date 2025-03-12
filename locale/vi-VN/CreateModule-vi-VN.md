@@ -5,7 +5,7 @@
 ```bash
 mkdir test-module
 cd test-module
-npx @roxavn/cli gen module
+npx -p @roxavn/cli roxavn gen module
 ```
 
 2. Lúc này script đã tạo sẵn code base và cài đặt các thư viện cần thiết. Bạn muốn chuẩn hóa code base với biome, commitlint, ... thì chạy thêm câu lệnh sau
