@@ -6,7 +6,7 @@
 npm run dev
 ```
 
-Khi vào trang `http://localhost:3000/admin/apps` với tài khoản `admin` vẫn chưa thấy `module test` vì chưa cập nhật permission mới cho `admin`
+Khi vào trang `http://[DEV_SERVER]/admin/apps` với tài khoản `admin` vẫn chưa thấy `module test` vì chưa cập nhật permission mới cho `admin`
 
 2. Tạo script để thêm permission mới cho `admin` bằng cách tạo install hook
 
@@ -37,4 +37,4 @@ export class InstallHook extends BaseInstallHook {
 npx roxavn hook
 ```
 
-4. Vào lại trang `http://localhost:3000/admin/apps` sẽ thấy module mới. Click vào module có thể thêm mới và xem các `job` được tạo
+4. Vào lại trang `http://[DEV_SERVER]/admin/apps` sẽ thấy module mới. Click vào module có thể thêm mới và xem các `job` được tạo

@@ -22,7 +22,7 @@ test-module/
 │       ├── admin/            # chứa page cho admin app
 │       ├── me/               # chứa page cho me app
 │       ├── pages/            # chứa file khai báo web page, <a href="https://remix.run/docs/en/1.19.3/file-conventions/routes-files">chi tiết</a>
-│       │   └── abc.tsx       # link page http://localhost:3000/abc
+│       │   └── abc.tsx       # link page http://[DEV_SERVER]/abc
 │       └── export/           # chứa page cho me app
 │           ├── module.ts     # khai báo module web
 │           └── components/   # chứa file React components dùng chung
@@ -34,7 +34,7 @@ test-module/
 |   ├── icon.svg       # icon cho module
 |   ├── abc.txt        # có thể thêm bất cứ file vào trong folder này
 |   └── test/
-|       └── a.png      # link file http://localhost:3000/static/test-module/test/a.png
+|       └── a.png      # link file http://[DEV_SERVER]/static/test-module/test/a.png
 |
 ├── dist/              # để publish module, được tạo ra sau khi chạy `npx roxavn build`
 ├── .web/              # cho quá trình dev, được tạo ra sau khi chạy `npx roxavn sync`

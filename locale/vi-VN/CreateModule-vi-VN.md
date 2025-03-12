@@ -41,7 +41,7 @@ npx roxavn hook
 npm run dev
 ```
 
-7. Mở đường dẫn `http://localhost:3000/admin/apps` trên trình duyệt, đăng nhập với user `admin` mật khẩu `admin`
+7. Mở đường dẫn `http://[DEV_SERVER]/admin/apps` trên trình duyệt, đăng nhập với user `admin` mật khẩu `admin`
 
 8. Bạn có thể thêm các module có sẵn từ RoxaVN hay từ các nhà phát triển khác. Ở đây ví dụ sẽ thêm module `@roxavn/module-project`
 
@@ -65,10 +65,10 @@ npx roxavn migration -r
 npm run dev
 ```
 
-11. Lúc này bạn vào trang `http://localhost:3000/admin/apps` thì sẽ chưa thấy module mới. Vì module `@roxavn/module-project` có thêm những permissions mới, nên cần cập nhật những permissions này cho user admin. Module `@roxavn/module-project` đã export sẵn script để cập nhật quyền cho admin qua install hook, nên chỉ cần chạy lại `hook`
+11. Lúc này bạn vào trang `http://[DEV_SERVER]/admin/apps` thì sẽ chưa thấy module mới. Vì module `@roxavn/module-project` có thêm những permissions mới, nên cần cập nhật những permissions này cho user admin. Module `@roxavn/module-project` đã export sẵn script để cập nhật quyền cho admin qua install hook, nên chỉ cần chạy lại `hook`
 
 ```bash
 npx roxavn hook
 ```
 
-12. Refresh lại trang `http://localhost:3000/admin/apps` thì sẽ thấy module mới `@roxavn/module-project`. Có thể xem các permissions mới tại `http://localhost:3000/admin/apps/@roxavn@module-user/roles`
+12. Refresh lại trang `http://[DEV_SERVER]/admin/apps` thì sẽ thấy module mới `@roxavn/module-project`. Có thể xem các permissions mới tại `http://[DEV_SERVER]/admin/apps/@roxavn@module-user/roles`
