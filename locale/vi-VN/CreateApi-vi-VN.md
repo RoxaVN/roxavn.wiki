@@ -32,7 +32,7 @@ import { baseModule } from "./module.js";
 
 export const scopes = accessManager.makeScopes(baseModule, {
   Job: {
-    schema: Type.Entity({
+    schema: Type.Resource({
       name: Type.String(),
       description: Type.String(),
     }),
@@ -89,19 +89,19 @@ getMany: jobSource.getMany({
 
 ```ts
 import { InferApiRequest } from '@roxavn/core/base';
-import { CreateEntityService, GetManyEntitiesService } from '@roxavn/core/server';
+import { CreateResourceService, GetManyResourcesService } from '@roxavn/core/server';
 import { jobApi, scopes } from '../../base/index.js';
 import { serverModule } from '../module.js';
 
 @serverModule.useApi(jobApi.create)
-export class CreateJobService extends CreateEntityService<
+export class CreateJobService extends CreateResourceService<
   InferApiRequest<typeof jobApi.create>
 > {
   scope = scopes.Job;
 }
 
 @serverModule.useApi(jobApi.getMany)
-export class GetJobsService extends GetManyEntitiesService<
+export class GetJobsService extends GetManyResourcesService<
   InferApiRequest<typeof jobApi.getMany>,
   typeof scopes.Job
 > {
