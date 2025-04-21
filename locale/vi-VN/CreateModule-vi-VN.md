@@ -41,7 +41,7 @@ npx roxavn hook
 npm run dev
 ```
 
-7. Mở đường dẫn `http://[DEV_SERVER]/admin/apps` trên trình duyệt, đăng nhập với user `admin` mật khẩu `admin`
+7. Mở đường dẫn `http://[DEV_SERVER]/login?ref=%2Fadmin%2Fapps` trên trình duyệt, đăng nhập với user `admin` mật khẩu `admin`
 
 8. Bạn có thể thêm các module có sẵn từ RoxaVN hay từ các nhà phát triển khác. Ở đây ví dụ sẽ thêm module `@roxavn/module-project`
 
