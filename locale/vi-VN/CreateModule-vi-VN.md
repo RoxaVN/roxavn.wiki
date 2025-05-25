@@ -26,7 +26,7 @@ DATABASE_LOGGING = 1
 4. Tạo các bảng cho database
 
 ```bash
-npx roxavn migration -u
+npx roxavn-ts migration:up
 ```
 
 5. Tạo user admin và cập nhật các quyền cần thiết
@@ -56,7 +56,7 @@ npx roxavn sync
 9. Bạn cần chạy lại migration để tạo bảng cho module `@roxavn/module-project`
 
 ```bash
-npx roxavn migration -u
+npx roxavn-ts migration:up
 ```
 
 10. Khởi động lại server dev
