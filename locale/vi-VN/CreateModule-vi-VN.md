@@ -14,7 +14,7 @@ npx -p @roxavn/cli roxavn gen module
 npx roxavn gen module convention
 ```
 
-3. Tiếp theo, tạo file .env với nội dung sau để cấu hình môi trường
+3. Tiếp theo, tạo file `.env` với nội dung sau để cấu hình môi trường. Bạn phải tạo database với cấu hình như trong file `.env`
 
 ```bash
 # thông tin kết nối đến postgresql
