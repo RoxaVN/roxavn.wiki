@@ -50,7 +50,7 @@ export const jobPage = webModule.addAdminPage({
 });
 ```
 
-3. Chạy lệnh `npx roxavn i18n -g` để cập nhật file ngôn ngữ tiếng anh `static/locales/en.json` cho các key mới. Xem thêm [react-i18next](https://react.i18next.com/)
+3. Chạy lệnh `npx roxavn i18n` để cập nhật file ngôn ngữ tiếng anh `static/locales/en.json` cho các key mới. Xem thêm [react-i18next](https://react.i18next.com/)
 
 ```json
 {
