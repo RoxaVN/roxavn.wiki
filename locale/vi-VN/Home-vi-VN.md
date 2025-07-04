@@ -6,7 +6,7 @@ RoxaVN là full stack web framework, được thiết kế theo kiến trúc mod
 
 ### Tại sao nên dùng RoxaVN?
 
-- RoxaVN được viết bằng Typescript nên kiểu dữ liệu sẽ được đồng bộ giữa backend và frontend (giống như [tRPC](https://trpc.io/))
+- RoxaVN được viết bằng Typescript nên đảm bảo đồng bộ kiểu dữ liệu (giống như [tRPC](https://trpc.io/)) và **đồng bộ uỷ quyền** giữa backend với frontend 
 - RoxaVN có nhiều module có sẵn để tái sử dụng trong tất cả các lĩnh vực như game, mạng xã hội, erp, thương mại điện tử, blockchain, ...
 - Tool `@roxavn/cli` giúp tự động tạo code với template sẵn có, giúp quá trình phát triển nhanh gọn, chuẩn hóa
 
