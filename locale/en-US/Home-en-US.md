@@ -6,7 +6,7 @@ RoxaVN is a full-stack web framework designed with a modular architecture. Each 
 
 ### Why use RoxaVN?
 
-- RoxaVN is written in TypeScript, which ensures type synchronization (similar to [tRPC](https://trpc.io/)) and **authorization synchronization** between backend and frontend
+- Both the server and client use TypeScript => API **request/response types** and **authorization policies** are shared across the stack.
 - RoxaVN provides many reusable modules for various domains such as gaming, social networks, ERP, e-commerce, blockchain, etc.
 - The `@roxavn/cli` tool helps automatically generate code with predefined templates, making development faster and more standardized
 - Cross-platform application development
